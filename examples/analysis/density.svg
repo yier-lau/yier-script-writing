@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="613" viewBox="0 0 980 613" role="img" aria-labelledby="chart-title chart-desc">
+<title id="chart-title">口播文案信息密度</title>
+<desc id="chart-desc">每 10 秒新增语义单元数。0–16 秒：1.25；16–31 秒：2.00；31–39 秒：0.00；39–52 秒：2.31；52–61 秒：0.00；61–76 秒：1.33；76–85 秒：1.11。</desc>
+<rect width="980" height="613" rx="20" fill="#f8f7f3"/>
+<g font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#25272c">
+<text x="84" y="62" font-size="34" font-weight="700">口播文案信息密度</text>
+<text x="84" y="97" font-size="17" fill="#525762">预计口播时间 · 共 85 秒 · 每 10 秒新增语义单元数</text>
+<path d="M 84 388.000 H 930" stroke="#dededb"/>
+<text x="70" y="393.000" text-anchor="end" font-size="15">0.0</text>
+<path d="M 84 339.000 H 930" stroke="#dededb"/>
+<text x="70" y="344.000" text-anchor="end" font-size="15">0.5</text>
+<path d="M 84 290.000 H 930" stroke="#dededb"/>
+<text x="70" y="295.000" text-anchor="end" font-size="15">1.0</text>
+<path d="M 84 241.000 H 930" stroke="#dededb"/>
+<text x="70" y="246.000" text-anchor="end" font-size="15">1.5</text>
+<path d="M 84 192.000 H 930" stroke="#dededb"/>
+<text x="70" y="197.000" text-anchor="end" font-size="15">2.0</text>
+<path d="M 84 143.000 H 930" stroke="#dededb"/>
+<text x="70" y="148.000" text-anchor="end" font-size="15">2.5</text>
+<path d="M 84.000 388 v 6" stroke="#6a6c72"/>
+<text x="84.000" y="413" text-anchor="middle" font-size="15">0</text>
+<path d="M 243.247 388 v 6" stroke="#6a6c72"/>
+<text x="243.247" y="413" text-anchor="middle" font-size="15">16</text>
+<path d="M 392.541 388 v 6" stroke="#6a6c72"/>
+<text x="392.541" y="413" text-anchor="middle" font-size="15">31</text>
+<path d="M 472.165 388 v 6" stroke="#6a6c72"/>
+<text x="472.165" y="413" text-anchor="middle" font-size="15">39</text>
+<path d="M 601.553 388 v 6" stroke="#6a6c72"/>
+<text x="601.553" y="413" text-anchor="middle" font-size="15">52</text>
+<path d="M 691.129 388 v 6" stroke="#6a6c72"/>
+<text x="691.129" y="413" text-anchor="middle" font-size="15">61</text>
+<path d="M 840.424 388 v 6" stroke="#6a6c72"/>
+<text x="840.424" y="413" text-anchor="middle" font-size="15">76</text>
+<path d="M 930.000 388 v 6" stroke="#6a6c72"/>
+<text x="930.000" y="413" text-anchor="middle" font-size="15">85</text>
+<path d="M 84.000 265.500 V 265.500 H 243.247 V 192.000 H 392.541 V 388.000 H 472.165 V 161.846 H 601.553 V 388.000 H 691.129 V 257.333 H 840.424 V 279.111 H 930.000" fill="none" stroke="#25272c" stroke-width="3.6" stroke-linejoin="round"/>
+<path d="M 302.965 143 V 388" stroke="#1d5d61" stroke-width="1.2" stroke-dasharray="4 5"/>
+<text x="302.965" y="135" text-anchor="middle" font-size="13" font-weight="700" fill="#1d5d61">1</text>
+<text x="84" y="454" font-size="17" fill="#1d5d61">1   22 秒 · 价值 · 把下一顿要用的东西放在一起</text>
+<path d="M 601.553 143 V 388" stroke="#1d5d61" stroke-width="1.2" stroke-dasharray="4 5"/>
+<text x="601.553" y="122" text-anchor="middle" font-size="13" font-weight="700" fill="#1d5d61">2</text>
+<text x="84" y="485" font-size="17" fill="#1d5d61">2   52 秒 · 价值 · 下次开门接着上次的决定</text>
+<path d="M 651.318 143 V 388" stroke="#a3313f" stroke-width="1.2" stroke-dasharray="4 5"/>
+<text x="651.318" y="109" text-anchor="middle" font-size="13" font-weight="700" fill="#a3313f">3</text>
+<text x="84" y="516" font-size="17" fill="#a3313f">3   57 秒 · 检查 · 连续复述，第二句重复第一句的字面意思</text>
+<rect x="140.624" y="239.500" width="46" height="20" rx="4" fill="#f8f7f3"/>
+<text x="163.624" y="254.500" text-anchor="middle" font-size="14" font-weight="600">1.25</text>
+<rect x="294.894" y="166.000" width="46" height="20" rx="4" fill="#f8f7f3"/>
+<text x="317.894" y="181.000" text-anchor="middle" font-size="14" font-weight="600">2.00</text>
+<rect x="409.353" y="362.000" width="46" height="20" rx="4" fill="#f8f7f3"/>
+<text x="432.353" y="377.000" text-anchor="middle" font-size="14" font-weight="600">0.00</text>
+<rect x="513.859" y="169.846" width="46" height="20" rx="4" fill="#f8f7f3"/>
+<text x="536.859" y="184.846" text-anchor="middle" font-size="14" font-weight="600">2.31</text>
+<rect x="623.341" y="362.000" width="46" height="20" rx="4" fill="#f8f7f3"/>
+<text x="646.341" y="377.000" text-anchor="middle" font-size="14" font-weight="600">0.00</text>
+<rect x="742.776" y="231.333" width="46" height="20" rx="4" fill="#f8f7f3"/>
+<text x="765.776" y="246.333" text-anchor="middle" font-size="14" font-weight="600">1.33</text>
+<rect x="862.212" y="253.111" width="46" height="20" rx="4" fill="#f8f7f3"/>
+<text x="885.212" y="268.111" text-anchor="middle" font-size="14" font-weight="600">1.11</text>
+<text x="930" y="436" text-anchor="end" font-size="15">口播时间（秒）</text>
+<text x="84" y="588" font-size="14" fill="#525762">区间平均密度 · 发布前理论分析</text>
+</g>
+</svg>
