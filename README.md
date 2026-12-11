@@ -1,5 +1,11 @@
 # 一贰 · 文案创作 Skill
 
+## 一句话安装
+
+复制下面这句话发给你的 Agent。
+
+> [https://github.com/yier-lau/yier-script-writing](https://github.com/yier-lau/yier-script-writing) 帮我安装这个仓库里的一贰文案创作 Skill，安装 v1.1.0 正式版。
+
 把想说的话，写成自己愿意开口讲的短视频口播稿。
 
 **v1.1.0** · 作者 **一贰** · [MIT 许可证](LICENSE)
